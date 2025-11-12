@@ -1,0 +1,78 @@
+.container{
+    width:750px;
+    max-width: 92%;
+    margin: 36px auto;
+    background: white; 
+    padding: 28px 36px;
+    border-radius:8px;
+    box-shadow: 0 8px 24px rgba(10,20,30,0.06);
+}
+header{
+    text-align: center;
+    padding-bottom: 3px 
+}
+h1{
+    font-size: 40px;
+    margin: 6px 0;
+    color:black
+ }
+.role{
+    margin:0;
+    font-weight: 600;
+    color:black;
+    font-size: 20px;
+}
+.contact{
+    margin-top: 10px;
+    font-size: 14px;
+}
+section{
+    margin-bottom: 18px;
+}
+section h2{
+    margin: 0 0 10px 0;
+    font-size: 20px;
+    border-bottom: 2px solid #cac5c5;
+    padding-bottom: 8px;
+}
+.row{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.left{
+    flex: 1;
+} 
+.right{
+    min-width: 120px;
+    text-align: right;
+    color: black;
+    margin-top: 8px;
+}
+.date{
+    font-weight: 600;
+}
+.item h3{
+    margin: 6px 0;
+    font-size: 16px;
+}
+.item p{
+    margin: 4px 0;
+    padding: 6px;
+
+}
+ul{
+    margin: 8px 0 0 18px;
+}
+li{
+    margin:6px;
+}
+footer{
+    border-top: 1px dashed #8e8881;
+    padding-top: px;
+    font-size: 14px;
+    text-align: center;
+}
+.summary{
+    margin-top: 40px;
+}
